@@ -1,0 +1,29 @@
+[0m00:06:33.654047 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000249B93641A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000249B4FBB390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000249BB377D90>]}
+
+
+============================== 00:06:33.662663 | e9c119f8-a02a-4f92-8a43-a63c9dee60b4 ==============================
+[0m00:06:33.662663 [info ] [MainThread]: Running with dbt=1.10.13
+[0m00:06:33.663482 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'C:\\Users\\Lenovo\\.dbt', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt init ins_dbt', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m00:06:33.675107 [debug] [MainThread]: Starter project path: C:\Program Files\Python313\Lib\site-packages\dbt\include\starter_project
+[0m00:06:33.684158 [info ] [MainThread]: 
+Your new dbt project "ins_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m00:06:33.684878 [info ] [MainThread]: Setting up your profile.
+[0m00:10:00.409452 [info ] [MainThread]: Profile ins_dbt written to C:\Users\Lenovo\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m00:10:00.411076 [debug] [MainThread]: Command `dbt init` succeeded at 00:10:00.410926 after 206.94 seconds
+[0m00:10:00.411473 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000249CC542D70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000249CA978A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000249CC55A140>]}
+[0m00:10:00.411870 [debug] [MainThread]: Flushing usage events
+[0m00:10:02.977668 [debug] [MainThread]: An error was encountered while trying to flush usage events
