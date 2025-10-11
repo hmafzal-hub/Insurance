@@ -104,9 +104,3 @@ Below is the architecture diagram of the pipeline:
 ```
 
 ---
-
-## Future Improvements
-- Add CI/CD for dbt transformations.
-- Implement monitoring and alerting for Airbyte syncs.
-- Use dbt docs for auto-generated data documentation.
-- Introduce role-based access control in Power BI.
